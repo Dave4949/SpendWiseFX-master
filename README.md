@@ -1,5 +1,7 @@
 # SpendWise — JavaFX Personal Finance Tracker
 
+UML Diagram is in the report ;)
+
 ## Requirements
 - JDK 21 or newer
 - Apache NetBeans with Maven support
